@@ -1,0 +1,12 @@
+{
+  "name": "fintrack-deploy",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "cd fintrack-personal-finance-manager-v2/fintrack && npm install --prefix server && npm install --prefix client --include=dev && npm run build --prefix client",
+    "start": "node fintrack-personal-finance-manager-v2/fintrack/server/server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
